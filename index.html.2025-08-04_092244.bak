@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kri Fanm Ayiti</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">Kri Fanm Ayiti</div>
+    <nav>
+      <ul>
+        <li><a href="#">Accueil</a></li>
+        <li><a href="#">À Propos</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Actualités</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#" class="don-btn">Faire un Don</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>KRI FANM AYITI</h1>
+      <h2>Kri Fanm Ayiti</h2>
+      <p><em>Pou Fanm ak Timoun ka viv pi byen</em></p>
+      <p>Défendre les droits des femmes et des enfants pour une société plus équitable en Haïti</p>
+      <div class="buttons">
+        <a href="#" class="btn discover">DÉCOUVRIR</a>
+        <a href="#" class="btn support">SOUTENIR</a>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

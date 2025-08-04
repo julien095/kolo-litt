@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kri Fanm Ayiti</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">kolo litteraire</div>
+    <nav>
+      <ul>
+        <li><a href="#">Accueil</a></li>
+        <li><a href="#">À Propos</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Actualités</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#" class="don-btn">Faire un Don</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>kolo litteraire</h1>
+      <h2>kolo litteraire</h2>
+      <p><em>poeme le Fils du Noir d'Oswald Durant</em></p>
+      <p>Je ne puis plus aimer ; le souffle d’une femme
+Ne fera plus frémir mon cœur maintenant froid,
+Car, il a fui, ce temps où deux yeux en mon âme
+Alluminaient un désir mêlé d’un vague effroi :<br><br>
+
+Vieillard de trente étés, mon cœur n’a plus de flamme ;
+Je m’en vais las, courbé, sans joie et sans émoi ;
+Le colombe roucoule et l’amante se pâme,
+Tout s’aime et se caresse en vain autour de moi…<br><br>
+</p>
+      <div class="buttons">
+        <a href="#" class="btn discover">DÉCOUVRIR</a>
+        <a href="#" class="btn support">SOUTENIR</a>
+      </div>
+    </div>
+  </section>
+  </main>
+</body>
+</html>

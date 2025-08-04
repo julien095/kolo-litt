@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kolo Littérature</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo" >Kolo Littérature<img src="data:image/png;base64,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" alt="kolo litterature" class="logo">
+	</div>
+    <nav>
+      <ul>
+        <li><a href="#">Accueil</a></li>
+        <li><a href="#">À Propos</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Actualités</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#" class="don">Faire un Don</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>KOLO LITTÉRATURE</h1>
+      <h2>Pou Lespri ak Plim Ka Viv</h2>
+      <p>Defann valè literè, ankouraje jèn ekriven, e bati yon sosyete plis konsyan ak edike</p>
+      <div class="buttons">
+        <a href="#" class="btn discover">DÉCOUVRIR</a>
+        <a href="#" class="btn support">SOUTENIR</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seksyon 1 -->
+  <main>
+  <section class="section-articles">
+    <h2>Dènye Atik yo</h2>
+    <div class="articles">
+      <article>
+        <h3>Literati ak Libète</h3>
+        <p>Atik sa analize kijan literati ka sèvi kòm zouti libète pou pèp ayisyen.</p>
+      </article>
+      <article>
+        <h3>Vwa Fanm nan Literati</h3>
+        <p>Yon kout je sou kontribisyon fanm nan literati modèn Ayiti.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Seksyon 2 -->
+  <section class="section-articles">
+    <h2>Sèvis Nou Ofri</h2>
+    <div class="articles">
+      <article>
+        <h3>Atelye Ekriti</h3>
+        <p>Nou òganize fòmasyon pou jèn ki vle devlope kapasite ekriti yo.</p>
+      </article>
+      <article>
+        <h3>Publikasyon Atik</h3>
+        <p>Nou bay opòtinite pou jèn mete atik yo sou entènèt atravè blog Kolo a.</p>
+      </article>
+    </div>
+  </section>
+ </main>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kolo Littérature</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">Kolo Littérature</div>
+    <nav>
+      <ul>
+        <li><a href="#">Accueil</a></li>
+        <li><a href="#">À Propos</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Actualités</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#" class="don">Faire un Don</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>KOLO LITTÉRATURE</h1>
+      <h2>Pou Lespri ak Plim Ka Viv</h2>
+      <p>Defann valè literè, ankouraje jèn ekriven, e bati yon sosyete plis konsyan ak edike</p>
+      <div class="buttons">
+        <a href="#" class="btn discover">DÉCOUVRIR</a>
+        <a href="#" class="btn support">SOUTENIR</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seksyon 1 -->
+  <section class="section-articles">
+    <h2>Dènye Atik yo</h2>
+    <div class="articles">
+      <article>
+        <h3>Literati ak Libète</h3>
+        <p>Atik sa analize kijan literati ka sèvi kòm zouti libète pou pèp ayisyen.</p>
+      </article>
+      <article>
+        <h3>Vwa Fanm nan Literati</h3>
+        <p>Yon kout je sou kontribisyon fanm nan literati modèn Ayiti.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Seksyon 2 -->
+  <section class="section-articles">
+    <h2>Sèvis Nou Ofri</h2>
+    <div class="articles">
+      <article>
+        <h3>Atelye Ekriti</h3>
+        <p>Nou òganize fòmasyon pou jèn ki vle devlope kapasite ekriti yo.</p>
+      </article>
+      <article>
+        <h3>Publikasyon Atik</h3>
+        <p>Nou bay opòtinite pou jèn mete atik yo sou entènèt atravè blog Kolo a.</p>
+      </article>
+    </div>
+  </section>
+
+</body>
+</html>
